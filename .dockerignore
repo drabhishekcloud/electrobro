@@ -1,0 +1,16 @@
+node_modules
+client/node_modules
+server/node_modules
+.git
+.env
+client/.env
+server/.env
+dist
+client/dist
+.gemini
+artifacts
+brain
+scratch
+*.log
+.firebase
+.firebaserc
